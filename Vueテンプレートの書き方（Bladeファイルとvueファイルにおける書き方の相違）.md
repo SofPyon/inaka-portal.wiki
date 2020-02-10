@@ -5,5 +5,5 @@
 
 ## Blade ファイル
 ```vue
-<my-component v-bind:my-prop="hello" v-on:click="handleClick" />
+<my-component v-bind:my-prop="hello" v-on:click="handleClick"></my-component>
 ```
